@@ -1,0 +1,62 @@
+<html>
+    <head>
+        <title>Instructions</title>
+        <link rel="stylesheet" type="text/css" href="css/main.css"/>
+    </head>
+    <body>
+        <div class="menu">
+            <div id="logo">Logo</div>
+            <div id="space"></div>
+            <div id="navs">
+                <a href="index.html" id="nav">Home</a>
+                <a href="instructions.html" id="nav">About</a>
+                <a href="contact.html" id="nav">Contact</a>
+            </div>
+        </div>
+        <hr>
+        <div class="Step 1">
+            <h1>Step 1 — Create a GitHub Repository</h1>
+            <p>Go to https://github.com and log in. (remember your user name)</p>
+            <p>Click New repository.</p>
+            <p>Name your repo [your_username].github.io</p>
+            <p>Set repository to Public.</p>
+            <p>Do NOT add README, .gitignore, or license.</p>
+            <p>Click Create repository.</p>
+        </div>
+        <div class="Step 2">
+            <h1>Step 2 — Open Your Project in VS Code</h1>
+            <p>Open the folder containing your HTML file(s).</p>
+            <p>Open the terminal in VS Code (Ctrl + `)</p>
+        </div>
+        <div class="Step 3">
+            <h1>Step 3 — Initialize Git Locally</h1>
+            <p>In the VSC Terminal, please type:</p>
+            <p>git init</p>
+            <p>git add .</p>
+            <p>git commit -m "Initial commit"</p>
+        </div>
+        <div class="Step 4">
+            <h1>Step 4 — Connect to GitHub Repo</h1>
+            <p>In the VSC Terminal, please type:</p>
+            <p>git remote add origin https://github.com/[YOUR_USERNAME]/[YOUR_REPO_NAME.git]</p>
+            <p>git branch -M main</p>
+        </div>
+        <div class="Step 5">
+            <h1>Step 5 — Push Your Files</h1>
+            <p>git push -u origin main</p>
+            <p>After this, all future changes should be done with</p>
+            <p>git add .</p>
+            <p>git commit -m "Update" (This is what we called a message, you will type in short description of what this update is about")</p>
+            <p>git push</p>
+        </div>
+        <div class="Step 6">
+            <h1>Step 6 — Publish with GitHub Pages</h1>
+            <p>Go to your GitHub repository → Settings → Pages.</p>
+            <p>Under Source, select:</p>
+            <p>Branch: main</p>
+            <p>Folder: /root</p>
+            <p>Click Save.</p>
+            <p>Wait for a bit, and the site should display your public link! (Should be https://[YOUR_USERNAME].github.io/)</p>
+        </div>
+    </body>
+</html>
